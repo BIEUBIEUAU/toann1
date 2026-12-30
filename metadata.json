@@ -1,0 +1,6 @@
+{
+  "name": "Toán 1 Siêu Thị",
+  "description": "Hành trình 5 vùng đất săn 21 viên kim cương Toán lớp 1 tập 2 (Kết nối tri thức) cùng bạn Rô-bốt để mở khóa Siêu Thị Kỳ Diệu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
